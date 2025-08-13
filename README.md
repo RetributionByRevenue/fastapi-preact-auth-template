@@ -79,4 +79,45 @@ This application follows the MVC (Model-View-Controller) pattern:
 - **Views** (`views/`): HTML templates and frontend components
 - **Controllers** (`controllers/web_controller.py`): Handles HTTP requests and responses
 
+```
+  Libraries:
+
+  1. preact-min.js
+    - Minified Preact library (version 10.4.7)
+    - Lightweight React alternative (~3KB)
+    - Provides components, rendering, hooks support
+  2. preact-min-hooks.js
+    - Preact hooks (useState, useEffect, etc.)
+    - Enables functional component state management
+    - Includes: useState, useEffect, useContext, useMemo, etc.
+  3. htm-min.js
+    - HTM (Hyperscript Tagged Markup) version 3.0.4
+    - Allows JSX-like syntax without build step
+    - Enables htmlHello` template literals
+
+  Custom State Management:
+
+  4. simple-store.js
+    - Custom-written lightweight state management
+    - Alternative to Redux/Context for simple apps
+    - Features:
+        - setState(newState) - Update state
+      - getState() - Get current state
+      - subscribe(listener) - Watch state changes
+      - reset() - Reset to initial state
+    - Exports genericStore instance used across your app
+
+  Your Architecture:
+
+  This setup gives you:
+  - React-like development without build tools
+  - Component-based architecture with Preact
+  - Modern hooks (useState, useEffect)
+  - JSX-like templates with HTM
+  - Centralized state with custom SimpleStore
+
+  It's a clever "buildless" React-like stack that runs directly in
+  browsers!
+```
+
 The frontend uses Preact for component-based UI with a simple state management system.
